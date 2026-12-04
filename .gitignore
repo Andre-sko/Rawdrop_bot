@@ -1,0 +1,11 @@
+# Runtime state (may contain customer-related data)
+*.json
+*.tmp
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+# Secrets
+.env
